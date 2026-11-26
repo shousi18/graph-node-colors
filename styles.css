@@ -1,0 +1,33 @@
+.graph-node-colors-results {
+  max-height: 12rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.graph-node-colors-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.3rem 0.55rem;
+  border-radius: var(--radius-s);
+}
+
+label.graph-node-colors-row:hover,
+.graph-node-colors-row:focus-within {
+  background: var(--background-modifier-hover);
+}
+
+.graph-node-colors-row span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.graph-node-colors-row input,
+.graph-node-colors-row button {
+  flex: none;
+  margin: 0;
+}
+
+.graph-node-colors-status {
+  color: var(--text-error);
+}
