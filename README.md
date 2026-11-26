@@ -1,4 +1,4 @@
-# 图谱节点批量着色
+# Graph Node Colors
 
 在 Obsidian 里搜索并勾选多篇笔记，为它们创建一个共享颜色的原生图谱颜色组。搜索可以随时切换，已经勾选的笔记会留在「已选」列表。
 
@@ -8,7 +8,7 @@ Graph Node Colors lets you search for multiple notes and assign them one color i
 
 1. 确认使用 Obsidian 桌面版 1.13.7 或更新版本，并启用「关系图谱」核心插件。
 2. 在 Vault 配置目录的 `plugins` 下创建 `graph-node-colors` 文件夹。默认的完整位置是 `<Vault>/.obsidian/plugins/graph-node-colors/`。
-3. 将 `main.js`、`manifest.json` 和 `styles.css` 复制到该文件夹，重启 Obsidian，然后在「设置 → 第三方插件」中启用「图谱节点批量着色」。
+3. 将 `main.js`、`manifest.json` 和 `styles.css` 复制到该文件夹，重启 Obsidian，然后在「设置 → 第三方插件」中启用「Graph Node Colors」。
 
 ## 给两篇笔记设置同一个颜色
 
