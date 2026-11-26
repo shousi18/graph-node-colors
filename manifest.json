@@ -1,7 +1,7 @@
 {
   "id": "graph-node-colors",
-  "name": "图谱节点批量着色",
-  "version": "1.0.0",
+  "name": "Graph Node Colors",
+  "version": "1.0.1",
   "minAppVersion": "1.13.7",
   "description": "Select multiple notes and give their graph nodes the same color.",
   "author": "Yiding",
