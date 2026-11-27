@@ -31,3 +31,100 @@ label.graph-node-colors-row:hover,
 .graph-node-colors-status {
   color: var(--text-error);
 }
+
+.graph-node-colors-tabs,
+.graph-node-colors-group-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-block: 0.45rem;
+}
+
+.graph-node-colors-tabs button:last-child {
+  margin-inline-start: auto;
+}
+
+.graph-node-colors-groups {
+  max-height: 55vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+
+.graph-node-colors-unverified {
+  padding: 0.4rem 0;
+  color: var(--text-muted);
+}
+
+.graph-node-colors-unverified ul {
+  max-height: 10rem;
+  overflow-y: auto;
+}
+
+.graph-node-colors-group {
+  margin-block: 0.4rem;
+  padding: 0.5rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+}
+
+.graph-node-colors-members {
+  margin-block: 0.25rem;
+  padding-inline-start: 1.65rem;
+}
+
+.graph-node-colors-group summary {
+  cursor: pointer;
+}
+
+.graph-node-colors-group-summary {
+  display: inline-flex;
+  max-width: calc(100% - 1.5rem);
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-inline-start: 0.25rem;
+  vertical-align: middle;
+}
+
+.graph-node-colors-group code {
+  display: block;
+  margin: 0.25rem 0.55rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.graph-node-colors-swatch,
+.graph-node-colors-row .graph-node-colors-swatch {
+  display: inline-block;
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 50%;
+  background-color: var(--graph-node-colors-swatch);
+}
+
+.graph-node-colors-hex,
+.graph-node-colors-row .graph-node-colors-hex {
+  flex: none;
+  color: var(--text-muted);
+  font-family: var(--font-monospace);
+}
+
+.graph-node-colors-rule-type,
+.graph-node-colors-rule-actions,
+.graph-node-colors-member-detail {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.graph-node-colors-rule-type {
+  padding-inline: 0.45rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+}
+
+.graph-node-colors-member-detail {
+  display: block;
+}
